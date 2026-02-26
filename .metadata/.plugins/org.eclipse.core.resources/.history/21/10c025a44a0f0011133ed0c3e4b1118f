@@ -1,0 +1,15 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+
+public class AppointmentDao {
+	private Connection con;
+
+	public AppointmentDao(Connection con) {
+		super();
+		this.con = con;
+	}
+	
+	
+
+}

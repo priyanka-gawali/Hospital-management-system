@@ -1,0 +1,72 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<%@include file="navBar.jsp" %>
+
+<div class="col-md-12">
+		<div class="card paint-card">
+			<div class="card-body">
+				<p class="fs-3 text-centertext-center">Patient Details</p>
+				
+
+				<table class="table">
+
+					<thead class="table-light">
+						<tr>
+							<th>Full Name</th>
+							<th>Gender</th>
+							<th>Age</th>
+							<th>Appoint Date</th>
+							<th>Email</th>
+							<th>Mob No</th>
+							<th>Diseases</th>
+							<th>Status</th>
+							<th>Action</th>
+
+						</tr>
+					</thead>
+
+					<tbody>
+		
+						<tr>
+							<td></td>
+							<td></td>
+							<td></td>
+							<td></td>
+							<td></td>
+							<td></td>
+							<td></td>
+							<td></td>
+							<td>
+								<%
+								if ("Pending".equalsIgnoreCase(ap.getStatus())) {
+								%> <a href="comment.jsp?id=<%=ap.getId()%>"
+								class="btn btn-success btn-sm">Comment</a> <%
+ } else {
+ %> <a href="#" class="btn btn-success btn-sm disabled">Comment</a> <%
+ }
+ %>
+							</td>
+
+						</tr>
+
+						<%
+						}
+						%>
+
+
+					</tbody>
+
+				</table>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+
+import com.itp.entity.Doctor;
+
+public class DoctorDao {
+
+	private Connection con;
+
+	public DoctorDao(Connection con) {
+		super();
+		this.con = con;
+	}
+	public boolean registerDoctor(Doctor d)
+	{
+		boolean f=false;
+		
+		try {
+			
+			String sql="insert into doctor"; 
+			
+		}catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+		return f;
+	}
+}

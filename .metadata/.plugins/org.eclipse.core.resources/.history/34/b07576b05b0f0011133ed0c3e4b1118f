@@ -1,0 +1,111 @@
+<%@page import="com.itp.dao.AppointmentDao"%>
+<%@page import="java.util.List"%>
+<%@page import="com.itp.entity.Appointment"%>
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+    <%@ taglib prefix = "c" uri="http://java.sun.com/jsp/jstl/core"  %>
+   <%@page isELIgnored="false" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<%@include file="component/allCss.jsp"%>
+<style>
+.backImg {
+	background: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+		url("img/doct3.jpeg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	height: 250px;
+	width: 100%;
+}
+
+.doctor-img {
+	width: 100%;
+	max-width: 350px;
+}
+
+.card {
+	border-radius: 10px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+</style>
+
+</head>
+<body>
+	<%@include file="component/navBar.jsp"%>
+	
+	<!-- Background Header -->
+	<div class="container-fluid backImg"></div>
+
+
+	<div class="container mt-5 mb-5">
+    <div class="row align-items-center">
+
+        <!-- Left Content -->
+        <div class="col-md-8">
+            <div class="card p-4">
+                <h3 class="text-center">View Appointment</h3>
+                <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Gender</th>
+                                <th>Age</th>
+                                <th>Appoint Date</th>
+                                <th>Diseases</th>
+                                <th>Doctor Name</th>
+                                 <th>Status</th>
+                               
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                          
+                           <%
+                           int id=(Integer) session.getAttribute("userObj");
+                           AppointmentDao dao=new AppointmentDao(DBConnection.getCon());
+                           List<Appointment> list =dao.getAllAppointmentByLoginUser(id);
+                           for(Appointment ap:list)
+                           {%>
+                           <tr>
+                           <td><%=ap.getFullName()%></td>
+                           <td><%=ap.getGender() %></td>
+                           <td><%=ap.getAge() %></td>
+                           <td><%=ap.getAppoinDate() %></td>
+                           <td><%=ap.getDiseases() %></td>
+                           <td><%=ap.getDoctorId() %></td>
+                           <td><%=ap.getStatus() %></td>
+                           
+                           <td>
+                            <a href="edit_doctor.jsp?id=<%= d.getId() %>" 
+                             class="btn btn-sm btn-primary">Edit</a>
+                           <a href="../deleteDoctor?id=<%= d.getId() %>" 
+                             class="btn btn-sm btn-danger">Delete</a>
+                           
+                           </td>
+                           </tr>
+                           
+                           <%} 
+                           %>
+                           
+                        </tbody>
+
+                    </table>
+            </div>
+        </div>
+
+        <!-- Doctor Image Right Side -->
+        <div class="col-md-4 text-center">
+            <img src="img/doct2.jpeg" class="doctor-img">
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

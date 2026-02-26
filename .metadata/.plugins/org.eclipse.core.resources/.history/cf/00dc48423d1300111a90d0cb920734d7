@@ -1,0 +1,9 @@
+package com.itp.userServlet;
+
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+
+@WebServlet("/changePassword")
+public class ChangePassword extends HttpServlet {
+
+}

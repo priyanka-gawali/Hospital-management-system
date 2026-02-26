@@ -1,0 +1,71 @@
+<%@page import="com.itp.entity.Doctor"%>
+<%@page import="java.util.List"%>
+<%@page import="com.itp.dao.AppointmentDao"%>
+<%@page import="com.itp.entity.Appointment"%>
+<%@page import="com.itp.db.DBConnection"%>
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<%@include file="navBar.jsp" %>
+
+<div class="col-md-12">
+		<div class="card paint-card">
+			<div class="card-body">
+				<p class="fs-3 text-centertext-center">Patient Details</p>
+				
+
+				<table class="table">
+
+					<thead class="table-light">
+						<tr>
+							<th>Full Name</th>
+							<th>Gender</th>
+							<th>Age</th>
+							<th>Appoint Date</th>
+							<th>Email</th>
+							<th>Mob No</th>
+							<th>Diseases</th>
+							<th>Status</th>
+							<th>Action</th>
+
+						</tr>
+					</thead>
+
+					<tbody>
+		<%
+		AppointmentDao dao = new AppointmentDao(DBConnection.getCon());
+		DoctorDao dao2=new DoctorDao(DBConnection.getCon());
+		List<Appointment> list = dao.getAllAppointment(); 
+		for (Appointment ap : list) {
+			%>
+			<tr>
+							<td><%=ap.getFullName()%></td>
+							<td><%=ap.getGender()%></td>
+							<td><%=ap.getAge()%></td>
+							<td><%=ap.getAppoinDate()%></td>
+							<td><%=ap.getEmail()%></td>
+							<td><%=ap.getPhno()%></td>
+							<td><%=ap.getDiseases()%></td>
+							<td><%=ap.getStatus()%></td>
+
+						</tr>
+			<%
+			} 
+			%>
+	
+					</tbody>
+
+				</table>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

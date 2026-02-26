@@ -1,0 +1,49 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+
+import com.itp.entity.Appointment;
+
+public class AppointmentDao {
+	private Connection con;
+
+	public AppointmentDao(Connection con) {
+		super();
+		this.con = con;
+	}
+	public boolean addAppointment(Appointment ap)
+	{
+		boolean f=false;
+		try {
+			
+			String sql="insert into appointment(user_id ,doctor_id,full_name, gender ,age,appoint_date , email ,phno,diseases ,address ,status) values(?,?,?,?,?,?,?,?,?,?,?)";
+			PreparedStatement ps=con.prepareStatement(sql);
+			ps.setInt(1,ap.getUserId());
+			ps.setInt(2,ap.getDoctorId());
+			ps.setString(3,ap.getFullName());
+			ps.setString(4,ap.getGender());
+			ps.setString(5,ap.getAge());
+			ps.setString(6,ap.getAppoinDate());
+			ps.setString(7,ap.getEmail());
+			ps.setString(8,ap.getPhno());
+			ps.setString(9,ap.getDiseases());
+			ps.setString(10,ap.getAddress());
+			ps.setString(11,ap.getStatus());
+
+			int i = ps.executeUpdate();
+			if(i==1)
+			{
+				f=true;
+			}
+			
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		
+		return f;
+	} 
+	
+	
+
+}

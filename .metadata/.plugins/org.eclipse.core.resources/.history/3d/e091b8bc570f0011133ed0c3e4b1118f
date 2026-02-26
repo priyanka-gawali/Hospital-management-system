@@ -1,0 +1,62 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+<%@include file="component/allCss.jsp"%>
+<style>
+.backImg {
+	background: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)),
+		url("img/doct3.jpeg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	height: 250px;
+	width: 100%;
+}
+
+.doctor-img {
+	width: 100%;
+	max-width: 350px;
+}
+
+.card {
+	border-radius: 10px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+</style>
+
+</head>
+<body>
+	<%@include file="component/navBar.jsp"%>
+	
+	<!-- Background Header -->
+	<div class="container-fluid backImg"></div>
+
+
+	<div class="container mt-5 mb-5">
+    <div class="row align-items-center">
+
+        <!-- Left Content -->
+        <div class="col-md-8">
+            <div class="card p-4">
+                <h3 class="text-center">Doctor Section</h3>
+                <p>
+                    Your content goes here...
+                </p>
+            </div>
+        </div>
+
+        <!-- Doctor Image Right Side -->
+        <div class="col-md-4 text-center">
+            <img src="img/doct2.jpeg" class="doctor-img">
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

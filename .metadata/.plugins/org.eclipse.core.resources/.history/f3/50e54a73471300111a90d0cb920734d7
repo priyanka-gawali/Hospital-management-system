@@ -1,0 +1,9 @@
+package com.itp.doctorServlet;
+
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+
+@WebServlet("/doctorUpdateProfile")
+public class EditProfile extends HttpServlet  {
+
+}

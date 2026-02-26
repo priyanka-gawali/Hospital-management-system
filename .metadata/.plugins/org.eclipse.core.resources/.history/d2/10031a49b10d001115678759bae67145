@@ -1,0 +1,10 @@
+package com.itp.adminServlet;
+
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+
+
+@WebServlet("/specialist")
+public class AddSpecialist extends HttpServlet {
+
+}

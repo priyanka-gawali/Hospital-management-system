@@ -1,0 +1,25 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin login Page</title>
+<%@include file="component/allCss.jsp" %>
+
+
+
+</head>
+<body>
+<%@include file="component/navBar.jsp" %>
+
+
+
+<h1>hello
+world</h1>
+
+<h2>hello priyanka</h2>
+	
+<%@include file="component/footer.jsp" %>
+</body>
+</html>

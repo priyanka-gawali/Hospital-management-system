@@ -1,0 +1,25 @@
+package com.itp.db;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class DBConnection {
+
+	private Connection con;
+	
+	public Connection getCon()
+	{
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			con=DriverManager.getConnection("jdbc:mysql://localhost:8083/hospita","root","root");
+			
+		}catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+		
+		return con;
+	}
+	
+	
+}

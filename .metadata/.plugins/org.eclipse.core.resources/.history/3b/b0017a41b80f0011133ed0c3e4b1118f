@@ -1,0 +1,42 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+    <%@ taglib prefix = "c" uri="http://java.sun.com/jsp/jstl/core"  %>
+   <%@page isELIgnored="false" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<%@include file="../component/allCss.jsp" %>
+</head>
+<body>
+<c:if test="${empty sessionScope.doctorObj}">
+    <c:redirect url="../doctor_login.jsp"/>
+</c:if>
+
+<h3>${sessionScope.doctorObj.fullName}</h3>
+
+<%@include file="navBar.jsp" %>
+
+<h1>doctor dashboard</h1>
+
+<!-- Doctor -->
+        <div class="col-md-4">
+            <div class="dashboard-card">
+                <i class="fa-solid fa-user-doctor"></i>
+              
+                <div class="title mt-2">Doctor</div>
+                <div class="count">5</div>
+            </div>
+        </div>
+        
+        <!-- Appointment -->
+        <div class="col-md-4">
+            <div class="dashboard-card">
+               <i class="fa-solid fa-business-time"></i>
+                <div class="title mt-2">Total Appointment</div>
+                <div class="count">453</div>
+            </div>
+        </div>
+</body>
+</html>

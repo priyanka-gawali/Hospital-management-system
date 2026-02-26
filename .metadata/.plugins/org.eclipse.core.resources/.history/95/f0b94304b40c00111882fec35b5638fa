@@ -1,0 +1,5 @@
+package com.itp.dao;
+
+public class UserDao {
+
+}

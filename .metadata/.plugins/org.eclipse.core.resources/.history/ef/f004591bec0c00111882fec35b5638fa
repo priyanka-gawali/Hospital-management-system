@@ -1,0 +1,50 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<%@include file="../component/allCss.jsp" %>
+<style>
+        body {
+            background-color: #f4f6f9;
+        }
+
+        .dashboard-card {
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            background: #fff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon {
+            font-size: 40px;
+            color: #198754;
+        }
+
+        .title {
+            font-size: 20px;
+            color: #198754;
+            font-weight: 500;
+        }
+
+        .count {
+            font-size: 22px;
+            font-weight: 600;
+            color: #198754;
+        }
+    </style>
+</head>
+<body>
+<%@include file="navBar.jsp" %>
+
+<h1>Admin Dashboard</h1>
+</body>
+</html>

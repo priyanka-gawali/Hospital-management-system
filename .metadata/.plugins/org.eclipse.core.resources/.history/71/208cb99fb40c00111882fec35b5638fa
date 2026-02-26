@@ -1,0 +1,30 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+
+import com.itp.entity.User;
+
+public class UserDao {
+	
+	private Connection con;
+
+	public UserDao(Connection con) {
+		super();
+		this.con = con;
+	}
+	
+	public boolean UserRegister(User u) {
+		boolean f= false;
+		
+		try {
+			
+		}catch(Exception e)
+		{
+			e.printStackTrace();
+			
+		}
+		
+		return f;
+	}
+
+}

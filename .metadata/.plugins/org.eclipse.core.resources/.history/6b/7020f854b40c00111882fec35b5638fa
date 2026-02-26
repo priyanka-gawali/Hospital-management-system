@@ -1,0 +1,9 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+
+public class UserDao {
+	
+	private Connection con;
+
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital System</title>
+
+   
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+            <i class="bi bi-house-door-fill"></i> Medi Home
+        </a>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Items -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">DOCTOR</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">PATIENT</a>
+                </li>
+
+            </ul>
+
+            <!-- Admin Dropdown -->
+            <div class="dropdown">
+                <button class="btn admin-btn dropdown-toggle"
+                        type="button"
+                        data-bs-toggle="dropdown">
+                    Admin
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">Login</a></li>
+                    <li><a class="dropdown-item" href="#">Profile</a></li>
+                    <li><a class="dropdown-item" href="#">Logout</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+
+
+
+</body>
+</html>

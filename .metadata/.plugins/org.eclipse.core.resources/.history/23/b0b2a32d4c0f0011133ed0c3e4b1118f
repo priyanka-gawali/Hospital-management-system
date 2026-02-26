@@ -1,0 +1,32 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+
+import com.itp.entity.Appointment;
+
+public class AppointmentDao {
+	private Connection con;
+
+	public AppointmentDao(Connection con) {
+		super();
+		this.con = con;
+	}
+	public boolean addAppointment(Appointment ap)
+	{
+		boolean f=false;
+		try {
+			
+			String sql="insert into appointment(user_id ,doctor_id,full_name, gender ,age,appoint_date , email ,phno,diseases ,address ,status) values(?,?,?,?,?,?,?,?,?,?,?)";
+			PreparedStatement ps=con.prepareStatement(sql);
+			
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		
+		return f;
+	} 
+	
+	
+
+}

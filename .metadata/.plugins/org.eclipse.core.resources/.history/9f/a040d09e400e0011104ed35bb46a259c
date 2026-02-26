@@ -1,0 +1,31 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+
+import com.itp.entity.Doctor;
+
+public class DoctorDao {
+
+	private Connection con;
+
+	public DoctorDao(Connection con) {
+		super();
+		this.con = con;
+	}
+	public boolean registerDoctor(Doctor d)
+	{
+		boolean f=false;
+		
+		try {
+			
+			String sql="insert into doctor(full_name, dob, qualification, specialist, email, mobno ,password) values (?,?,?,?,?,?,?)";
+			PreparedStatement ps=con.prepareSatstement(sql);
+			
+		}catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+		return f;
+	}
+}

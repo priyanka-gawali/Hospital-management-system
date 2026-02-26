@@ -1,0 +1,18 @@
+package com.itp.entity;
+
+public class Appointment {
+
+	private int id;
+	private int userId;
+	private String fullName;
+	private String gender;
+	private String age;
+	private String appoinDate;
+	private String email;
+	private String phno;
+	private String deseases;
+	private int doctorId;
+	private String address;
+	private String status;
+	
+}

@@ -1,0 +1,9 @@
+package com.itp.db;
+
+import java.sql.Connection;
+
+public class DBConnection {
+
+	private Connection con;
+	
+}

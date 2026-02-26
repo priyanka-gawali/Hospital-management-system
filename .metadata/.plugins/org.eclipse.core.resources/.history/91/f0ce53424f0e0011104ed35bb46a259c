@@ -1,0 +1,5 @@
+package com.itp.adminServlet;
+
+public class UpdateDoctor {
+
+}

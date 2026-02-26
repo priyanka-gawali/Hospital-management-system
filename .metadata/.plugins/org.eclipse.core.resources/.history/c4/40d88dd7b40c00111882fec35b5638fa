@@ -1,0 +1,33 @@
+package com.itp.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+
+import com.itp.entity.User;
+
+public class UserDao {
+	
+	private Connection con;
+
+	public UserDao(Connection con) {
+		super();
+		this.con = con;
+	}
+	
+	public boolean UserRegister(User u) {
+		boolean f= false;
+		
+		try {
+			String sql="insert into user(fullname,email,password)values(?,?,?)";
+			PreparedStatement ps=con.prepareStatement(sql);
+			
+		}catch(Exception e)
+		{
+			e.printStackTrace();
+			
+		}
+		
+		return f;
+	}
+
+}

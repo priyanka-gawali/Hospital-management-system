@@ -1,0 +1,16 @@
+package com.itp.adminServlet;
+
+import javax.servlet.http.HttpServlet;
+
+public class AdminLogout extends HttpServlet {
+	
+	try 
+	{
+		
+	}catch(Exception e)
+	{
+		e.printStackTrace();
+		
+	}
+
+}

@@ -1,0 +1,30 @@
+package com.itp.doctorServlet;
+
+import java.io.IOException;
+
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import com.itp.dao.AppointmentDao;
+
+@WebServlet("/updateStatus")
+public class UpdateStatus extends HttpServlet{
+
+	@Override
+	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		try {
+			int id=Integer.parseInt(req.getParameter("id"));
+			int doctor_id=Integer.parseInt(req.getParameter("doctorId"));
+			String comm=req.getParameter("comm");
+			
+			AppointmentDao dao=new AppointmentDao(id);
+			
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
+
+}
